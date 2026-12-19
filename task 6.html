@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        .grid-area{display: grid;
+            grid-template:
+            "header header " 10%
+            "asidbar contant " 1fr
+            "foter foter " 5%
+            /20% 1fr;
+            min-height: 100vh;
+                border: 5px solid black;
+       
+            
+        }
+        .header{
+            grid-area: header;
+            background-color: aqua;
+            
+        
+        }
+        .contant{display: grid;
+            grid-area: contant;
+
+             background-color: darkgoldenrod;  
+            grid-template:
+            "box1 box2" 1fr
+            "box3 box4" 1fr
+            / 1fr 1fr;
+            height: 100%;
+            padding: 9px 9px 9px 9px;
+               border: 5px solid black;
+               gap: 10px;
+        }
+        .asidbar{grid-area: asidbar;
+            background-color: dodgerblue;
+        }
+        .foter{grid-area: foter;
+            background-color: orange;
+            
+        }
+        .box1{display: grid;
+            grid-area: box1;
+    border: 5px solid black;
+
+
+        }
+        .box2{grid-area: box2;
+    border: 5px solid black;
+    justify-self: end;
+    
+
+        }
+        .box3{grid-area: box3;
+    border: 5px solid black;
+    height:60px;
+        }
+        .box4{
+            grid-area: box4;
+            display: grid;
+            border: 5px solid black;
+            height: 60px;
+            
+        }
+        .box5{
+             border: 5px solid black;
+        }
+        .box6{
+ border: 5px solid black;
+        }
+    </style>
+</head>
+<body class="grid-area">
+    <div class="header">
+        <h1>HEADERsw</h1>
+    </div>
+    <div class="contant">
+       
+     
+        
+        <div class="box1">
+            <h1>contant</h1>
+        </div>
+        <div class="box2">
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim illo commodi unde 
+                dignissimos maxime nemo eligendi sit corporis quasi, quam dolor ad nihil totam deleniti sunt nostrum harum beatae molestiae?
+            </p>
+        </div>
+        <div class="box3">
+            <p>
+                Lorem ipsum dolorlllllppppppppppppppppppppppppp, sit amet consectetur adipisicing elit. Incidunt sit
+                 laudantium repudiandae cum, officiis temporibus eum. Ut excepturi soluta, ratione aliquam ea explicabo neque cum tenetur iure accusamus et aut!
+            </p>
+        </div>
+        <div class="box4">
+            <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui cupiditate dicta molestias deleniti suscipit!
+                 Expedita beatae libero, sapiente est molestias, voluptatem sed omnis sequi consequuntur repellendus cumque fuga, incidunt ducimus.
+            </p>
+        </div>
+        <div class="box5">
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, cumque dolor.
+                 Totam, voluptate accusantium, fugit molestiae dolor at magnam itaque nemo quidem, animi illo suscipit cupiditate hic culpa. Quasi, rerum.
+            </p>
+        </div>
+        <div class="box6">
+            <p>
+                Lorem ipsumdolor sit amet consectetur adipisicing elit. Excepturi nihil odit quas reiciendis dolores ipsam non
+                 eveniet consectetur incidunt consequatur quae, quisquam cum, id dolorem, eius consequuntur provident accusamus magni!
+            </p>
+        </div>
+        <div>
+            <h1>ACTIV</h1>
+            <button>
+                <h1>1</h1>
+            </button>
+            <button>
+<h1>2</h1>
+            </button>
+            <button>
+               <h1>3</h1>
+            </button>
+            <button>
+<h1>4</h1>
+            </button>
+        </div>  
+    </div>
+    <div class="asidbar">
+        <h1>ASID BAR</h1>
+        <div>
+            <button1></button1>
+        </div>
+    </div>
+    <div class="foter">
+        <h1>FOTER</h1>
+    </div>
+</body>
+</html>
